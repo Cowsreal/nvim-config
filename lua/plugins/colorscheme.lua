@@ -1,6 +1,4 @@
 return {
-  -- add gruvbox
-  --
   {
     "catppuccin/nvim",
     lazy = true,
@@ -45,7 +43,7 @@ return {
     specs = {
       {
         "akinsho/bufferline.nvim",
-	 optional = true,
+        optional = true,
         opts = function(_, opts)
           if (vim.g.colors_name or ""):find("catppuccin") then
             opts.highlights = require("catppuccin.special.bufferline").get_theme()
@@ -55,20 +53,11 @@ return {
     },
   },
 
-  -- Configure LazyVim to load gruvbox
+  -- Make catppuccin the LazyVim colorscheme
   {
     "LazyVim/LazyVim",
     opts = {
       colorscheme = "catppuccin",
     },
-  },
-  {
-    "akinsho/bufferline.nvim",
-    optional = true,
-    opts = function(_, opts)
-      if (vim.g.colors_name or ""):find("catppuccin") then
-        opts.highlights = require("catppuccin.special.bufferline").get_theme()
-      end
-    end,
   },
 }

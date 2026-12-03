@@ -1,14 +1,20 @@
+-- Avante (AI assistant). The plugin itself comes from the LazyVim `ai.avante`
+-- extra in lazyvim.json; this just points it at Claude instead of Copilot.
+-- Needs ANTHROPIC_API_KEY in the environment.
 return {
   {
     "yetone/avante.nvim",
     opts = {
-      provider = "claude", -- This effectively tells it "Stop looking for Copilot"
-      claude = {
-        endpoint = "https://api.anthropic.com",
-        --        model = "claude-opus-4-5-20251101",
-        model = "claude-sonnet-4-5-20250929",
-        temperature = 0,
-        max_tokens = 4096,
+      provider = "claude",
+      providers = {
+        claude = {
+          endpoint = "https://api.anthropic.com",
+          model = "claude-sonnet-4-5-20250929",
+          extra_request_body = {
+            temperature = 0,
+            max_tokens = 4096,
+          },
+        },
       },
     },
   },

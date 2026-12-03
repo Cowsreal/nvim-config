@@ -12,14 +12,15 @@ opt.wrap = true
 opt.number = true -- Show line numbers
 opt.relativenumber = false -- Disable relative line numbers
 
+-- Fypp-preprocessed Fortran (MFC)
 vim.filetype.add({
   extension = {
     fpp = "fortran",
   },
 })
 
-vim.opt.clipboard = "unnamedplus"
-
+-- Yank/paste through the terminal (OSC 52) so the system clipboard works over SSH too
+opt.clipboard = "unnamedplus"
 vim.g.clipboard = {
   name = "OSC 52",
   copy = {
