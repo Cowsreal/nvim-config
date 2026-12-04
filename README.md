@@ -29,7 +29,6 @@ latest versions (commit the new lockfile afterwards).
 - A [Nerd Font](https://www.nerdfonts.com) in the terminal
 - A terminal that supports OSC 52 (clipboard goes through it, which also works over SSH)
 - `clangd` on `PATH` (Mason installs it if missing)
-- `ANTHROPIC_API_KEY` set in the environment, for Avante
 
 ## Layout
 
@@ -37,11 +36,10 @@ latest versions (commit the new lockfile afterwards).
 | --- | --- |
 | `lua/config/options.lua` | 3-space indent, wrap, `.fpp` as Fortran, OSC 52 clipboard |
 | `lua/config/lazy.lua` | lazy.nvim bootstrap; imports LazyVim, the clangd extra, and `lua/plugins/` |
-| `lazyvim.json` | LazyVim extras turned on (`ai.avante`, `lang.python`) |
+| `lazyvim.json` | LazyVim extras turned on (`lang.python`) |
 | `lua/plugins/colorscheme.lua` | catppuccin (mocha) |
 | `lua/plugins/lsp.lua` | clangd flags and fallback style (3-space, Allman) |
 | `lua/plugins/llvm.lua` | `.ll` as LLVM IR, tree-sitter `llvm` parser |
-| `lua/plugins/avante.lua` | Avante pointed at Claude |
 | `lua/plugins/snacks.lua` | explorer shows hidden and git-ignored files |
 | `ftplugin/` | per-language indent (C++ 3 spaces, Fortran 4 spaces) |
 | `lua/keylog.lua` | optional keystroke logger: `:KeylogStart`, `:KeylogStop`, `:KeylogStatus` |
